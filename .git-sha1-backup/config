@@ -1,0 +1,11 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[user]
+	name = Copilot
+	email = 198982749+Copilot@users.noreply.github.com
+[remote "origin"]
+	url = https://github.com/mz109054-alt/hisabi-sudani.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
