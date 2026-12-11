@@ -388,3 +388,7 @@ python3 -m http.server 8000
 ```
 
 ثم افتح `http://localhost:8000`.
+
+## النشر على GitHub Pages
+
+من إعدادات المستودع، افتح **Settings > Pages**، واختر **GitHub Actions** كمصدر للنشر.
